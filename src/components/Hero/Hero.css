@@ -1,0 +1,230 @@
+/*
+========================================
+HERO
+========================================
+*/
+
+.hero {
+
+  /* Altura total da tela */
+  height: 100vh;
+
+  /* Imagem principal */
+  background-image: url("/hero.jpg");
+
+  /* Faz a imagem ocupar toda a área */
+  background-size: cover;
+
+  /* Centraliza a imagem */
+  background-position: center;
+
+  /* Evita repetição */
+  background-repeat: no-repeat;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+}
+
+/*
+========================================
+OVERLAY
+========================================
+
+Escurece a imagem para o texto ficar legível
+*/
+
+.overlay {
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(135deg, #0f0f0f, #161616, #1d1d1d
+.65);
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  text-align: center;
+
+  color: white;
+
+  padding: 20px;
+}
+
+/*
+========================================
+TAG
+========================================
+*/
+
+.tag {
+
+  color: #f5b700;
+
+  font-size: 1rem;
+
+  font-weight: bold;
+
+  letter-spacing: 2px;
+
+  margin-bottom: 20px;
+
+  text-transform: uppercase;
+}
+
+/*
+========================================
+TÍTULO
+========================================
+*/
+
+.overlay h1 {
+
+  font-size: 4.5rem;
+
+  max-width: 900px;
+
+  line-height: 1.1;
+
+  margin-bottom: 20px;
+}
+
+/*
+========================================
+PARÁGRAFO
+========================================
+*/
+
+.overlay p {
+
+  font-size: 1.3rem;
+
+  max-width: 700px;
+
+  line-height: 1.6;
+
+  margin-bottom: 35px;
+
+  color: #e4e4e4;
+}
+
+/*
+========================================
+CONTAINER DOS BOTÕES
+========================================
+*/
+
+.buttons {
+
+  display: flex;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+}
+
+/*
+========================================
+BOTÃO PRINCIPAL
+========================================
+*/
+
+.btn {
+
+  background:#c62828;
+
+  color: white;
+
+  text-decoration: none;
+
+  padding: 15px 35px;
+
+  border-radius: 10px;
+
+  font-size: 1rem;
+
+  font-weight: bold;
+
+  transition: all .3s ease;
+}
+
+.btn:hover {
+
+  background: #b71c1c;
+
+  transform: translateY(-3px);
+}
+
+/*
+========================================
+BOTÃO WHATSAPP
+========================================
+*/
+
+.btn-whatsapp {
+
+  background: #25D366;
+
+  color: white;
+
+  text-decoration: none;
+
+  padding: 15px 35px;
+
+  border-radius: 10px;
+
+  font-size: 1rem;
+
+  font-weight: bold;
+
+  transition: all .3s ease;
+}
+
+.btn-whatsapp:hover {
+
+  transform: translateY(-3px);
+
+  opacity: .9;
+}
+
+/*
+========================================
+RESPONSIVIDADE
+========================================
+*/
+
+@media (max-width: 768px) {
+
+  .overlay h1 {
+
+    font-size: 2.5rem;
+  }
+
+  .overlay p {
+
+    font-size: 1rem;
+  }
+
+  .buttons {
+
+    flex-direction: column;
+
+    width: 100%;
+  }
+
+  .btn,
+  .btn-whatsapp {
+
+    width: 250px;
+  }
+}
